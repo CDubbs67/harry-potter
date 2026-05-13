@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wizard's Quest | Magic & Mystery</title>
+    <meta name="description" content="A magical adventure game where you defeat hooded figures and escape bald green chasers.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-layer">
+            <div class="stat-card">
+                <div>
+                    <div class="stat-label">Score</div>
+                    <div id="score-val" class="stat-value">0</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div>
+                    <div class="stat-label">Level</div>
+                    <div id="level-val" class="stat-value">1</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="start-menu">
+            <h1>Wizard's Quest</h1>
+            <p>Move with <b>WASD</b> or <b>ARROWS</b></p>
+            <p>Collect 👤 to level up. Avoid 🧟‍♂️!</p>
+            <button class="btn-restart" onclick="startGame()">Begin Ritual</button>
+        </div>
+
+        <div id="game-over">
+            <h1>Magic Failed</h1>
+            <p>The green chasers caught you.</p>
+            <div class="stat-card" style="margin: 10px 0;">
+                <div class="stat-label">Final Score: <span id="final-score" class="stat-value">0</span></div>
+            </div>
+            <button class="btn-restart" onclick="restartGame()">Rebirth</button>
+        </div>
+
+        <div id="flash-overlay" class="level-up-flash"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
